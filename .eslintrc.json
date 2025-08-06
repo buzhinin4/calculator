@@ -1,0 +1,21 @@
+{
+  "extends": [
+    "airbnb-base",
+    "plugin:prettier/recommended",
+    "plugin:import/recommended"
+  ],
+  "plugins": ["prettier", "import"],
+  "rules": {
+    "prettier/prettier": "error",
+    "import/no-unresolved": "off",
+    "import/extensions": "off",
+    "no-console": "off",
+    "no-unused-vars": "warn",
+    "no-param-reassign": "off",
+    "no-plusplus": "off"
+  },
+  "env": {
+    "browser": true,
+    "node": true
+  }
+}

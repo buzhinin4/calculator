@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.calculator {
+  background-color: #535353;
+  color: white;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.operand-line {
+  text-align: right;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 20px;
+  height: 30px;
+  line-height: 20px;
+  padding: 5px 10px;
+}
+
+.input-line {
+  text-align: right;
+  font-size: 35px;
+  height: 50px;
+  line-height: 35px;
+  padding: 5px 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.previous-number {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: right;
+  font-size: 20px;
+  height: 30px;
+  line-height: 20px;
+  padding: 5px 10px;
+}
+
+.btns {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  padding: 10px;
+}
+
+.btn {
+  color: white;
+  border: none;
+  height: 70px;
+  font-size: 1.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+.primary-btn {
+  background-color: #ff9f0a;
+}
+
+.second-primary-btn {
+  background-color: #646464;
+}
+
+.number-btn {
+  background-color: #7d7d7d;
+}
+
+.number-btn:nth-last-child(3) {
+  grid-column: span 2;
+  width: auto;
+  justify-content: center;
+}
+
+.theme-toggle-btn {
+  background-color: #646464;
+  padding: 10px 15px;
+}
